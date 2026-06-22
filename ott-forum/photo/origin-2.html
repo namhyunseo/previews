@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>원래 시안(블루) + 포럼사진2 (전경)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/static/pretendard.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      fontFamily: { sans: ['Pretendard', 'system-ui', 'sans-serif'] },
+      colors: {
+        ink: '#202734', muted: '#687386', line: '#d9dee8',
+        surface: '#f4f6f9', deep: '#e2e6ed', accent: '#1f5298', 'accent-soft': '#eaf0f8',
+      },
+    } },
+  }
+</script>
+</head>
+<body class="bg-surface font-sans text-ink antialiased">
+
+  <header class="absolute inset-x-0 top-0 z-50 text-white">
+    <div class="mx-auto flex h-16 max-w-6xl items-center gap-6 px-6">
+      <a href="#" class="shrink-0 border-2 border-white px-3 py-1 text-base font-bold tracking-tight">OTT포럼</a>
+      <nav class="hidden flex-1 gap-1 text-sm font-medium lg:flex">
+        <a class="px-4 py-2 transition hover:opacity-70" href="#">홈</a>
+        <a class="px-4 py-2 transition hover:opacity-70" href="#">포럼 소개</a>
+        <a class="px-4 py-2 transition hover:opacity-70" href="#">포럼 소식</a>
+        <a class="px-4 py-2 transition hover:opacity-70" href="#">학술활동</a>
+        <a class="px-4 py-2 transition hover:opacity-70" href="#">회원 공간</a>
+      </nav>
+      <div class="ml-auto flex items-center gap-1 text-sm">
+        <a class="px-3 py-1.5 transition hover:opacity-70" href="#">로그인</a>
+        <a class="rounded bg-white px-3 py-1.5 font-medium text-ink transition hover:bg-white/90" href="#">회원가입</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (풀스크린, 운영 시안 그대로) -->
+  <section class="relative flex min-h-screen items-center overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center grayscale" style="background-image:url('img/forum-2.jpg')"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-ink/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/30"></div>
+    <div class="absolute -left-40 top-1/4 h-[36rem] w-[36rem] rounded-full bg-accent/15 blur-[140px]"></div>
+    <div class="relative z-10 mx-auto w-full max-w-6xl px-6 text-white">
+      <div class="flex items-center gap-3 text-sm tracking-[0.25em] text-white/70">
+        <span class="h-px w-8 bg-accent"></span>OTT FORUM · 2019 ~ 현재
+      </div>
+      <h1 class="mt-6 text-5xl font-bold leading-[1.1] md:text-6xl">사단법인 한국OTT포럼</h1>
+      <p class="mt-4 text-2xl font-light text-white/90">온라인 미디어·OTT 정책 연구 포럼</p>
+      <p class="mt-6 max-w-2xl leading-relaxed text-white/75">
+        방송미디어와 OTT 융합서비스의 협력적 발전을 도모하고, 미디어 생태계의 공진화를 위한
+        산업·법제도 인프라를 연구합니다.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-3">
+        <a href="#" class="rounded bg-accent px-6 py-3 font-medium text-white shadow-lg shadow-accent/20 transition hover:brightness-110">포럼 소개 →</a>
+        <a href="#" class="rounded border border-white/40 px-6 py-3 font-medium text-white backdrop-blur-sm transition hover:bg-white/10">학술활동 일정 보기</a>
+      </div>
+    </div>
+    <div class="absolute bottom-6 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] tracking-widest text-white/50">
+      <span>SCROLL</span><span class="h-8 w-px bg-white/30"></span>
+    </div>
+  </section>
+
+  <!-- NOTICE -->
+  <section class="py-20">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="flex items-end justify-between border-b border-line pb-4">
+        <div><p class="text-xs font-semibold tracking-[0.2em] text-accent">NOTICE</p><h2 class="mt-1.5 text-2xl font-bold tracking-tight">공지사항</h2></div>
+        <a href="#" class="text-sm text-muted transition hover:text-accent">전체 보기 →</a>
+      </div>
+      <ul class="divide-y divide-line">
+        <li><a href="#" class="group flex items-center gap-4 py-4"><span class="shrink-0 rounded bg-accent px-2 py-0.5 text-xs font-medium text-white">공지</span><span class="flex-1 truncate transition group-hover:text-accent">2026년 정기총회 개최 안내</span><span class="shrink-0 text-sm text-muted">2026.04.02</span></a></li>
+        <li><a href="#" class="group flex items-center gap-4 py-4"><span class="shrink-0 rounded bg-accent px-2 py-0.5 text-xs font-medium text-white">공지</span><span class="flex-1 truncate transition group-hover:text-accent">FAST 정책 세미나 참가 신청 안내</span><span class="shrink-0 text-sm text-muted">2026.03.28</span></a></li>
+        <li><a href="#" class="group flex items-center gap-4 py-4"><span class="shrink-0 rounded bg-deep px-2 py-0.5 text-xs font-medium text-muted">일반</span><span class="flex-1 truncate transition group-hover:text-accent">2025년 회원 갱신 및 회비 납부 안내</span><span class="shrink-0 text-sm text-muted">2026.01.15</span></a></li>
+        <li><a href="#" class="group flex items-center gap-4 py-4"><span class="shrink-0 rounded bg-deep px-2 py-0.5 text-xs font-medium text-muted">일반</span><span class="flex-1 truncate transition group-hover:text-accent">뉴스레터 제8호 발행 안내</span><span class="shrink-0 text-sm text-muted">2025.12.20</span></a></li>
+        <li><a href="#" class="group flex items-center gap-4 py-4"><span class="shrink-0 rounded bg-deep px-2 py-0.5 text-xs font-medium text-muted">일반</span><span class="flex-1 truncate transition group-hover:text-accent">홈페이지 개편 안내</span><span class="shrink-0 text-sm text-muted">2025.11.30</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ACADEMIC -->
+  <section class="bg-white py-20">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="flex items-end justify-between border-b border-line pb-4">
+        <div><p class="text-xs font-semibold tracking-[0.2em] text-accent">ACADEMIC</p><h2 class="mt-1.5 text-2xl font-bold tracking-tight">최근 학술활동</h2></div>
+        <a href="#" class="text-sm text-muted transition hover:text-accent">전체 보기 →</a>
+      </div>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <a href="#" class="group block overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="aspect-video bg-cover bg-center" style="background-image:url('img/forum-5.jpg')"></div>
+          <div class="p-5"><p class="text-xs text-muted">2026.04.21 · 세미나</p><h3 class="mt-2 font-bold leading-snug transition group-hover:text-accent">OTT시대 FAST의 등장과 미디어 시장 변화 전망과 정책 제언</h3><p class="mt-3 text-sm text-muted">한국OTT포럼 주최·주관</p></div>
+        </a>
+        <a href="#" class="group block overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="aspect-video bg-cover bg-center" style="background-image:url('img/forum-6.jpg')"></div>
+          <div class="p-5"><p class="text-xs text-muted">2026.04.17 · 세미나</p><h3 class="mt-2 font-bold leading-snug transition group-hover:text-accent">OTT와 마케팅 혁신</h3><p class="mt-3 text-sm text-muted">한국OTT포럼 주최·주관</p></div>
+        </a>
+        <a href="#" class="group block overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="aspect-video bg-cover bg-center" style="background-image:url('img/forum-3.jpg')"></div>
+          <div class="p-5"><p class="text-xs text-muted">2025.12.05 · 세미나</p><h3 class="mt-2 font-bold leading-snug transition group-hover:text-accent">국내 OTT 생태계 진단 및 지속가능한 발전을 위한 과제</h3><p class="mt-3 text-sm text-muted">한국OTT포럼 주최·주관</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-line bg-white py-10">
+    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-6 text-sm text-muted md:flex-row md:items-center md:justify-between">
+      <div><p class="font-bold text-ink">사단법인 한국OTT포럼</p><p class="mt-1">서울특별시 영등포구 국회대로72길 22, 608호 (여의도동, 가든빌딩) · 회장: 안정상</p></div>
+      <nav class="flex gap-4"><a class="transition hover:text-ink" href="#">개인정보 처리방침</a><a class="transition hover:text-ink" href="#">이용약관</a><a class="transition hover:text-ink" href="#">관리자 로그인</a></nav>
+    </div>
+  </footer>
+
+</body>
+</html>
